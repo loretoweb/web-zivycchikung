@@ -346,3 +346,6 @@ details ul.carky{margin:10px 0 18px}
 .videa-dve{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:28px;text-align:center}
 .videa-dve p{margin:0 0 10px;font-size:15px;font-weight:600;color:var(--zlata-text)}
 @media (max-width:700px){.videa-dve{grid-template-columns:1fr}}
+
+.paticka .spodek a.web{color:var(--vin);text-decoration:none;font-weight:500}
+.paticka .spodek a.web:hover{text-decoration:underline}
