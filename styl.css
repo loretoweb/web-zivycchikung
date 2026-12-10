@@ -427,3 +427,50 @@ details ul.carky{margin:10px 0 18px}
 
 .cviky-boxy.mrizka-3x3{grid-template-columns:repeat(3,1fr)}
 @media (max-width:700px){.cviky-boxy.mrizka-3x3{grid-template-columns:1fr}}
+
+/* Akce: jednotný přehled, galerie, průvodce */
+.akce-prehled-sekce{padding:0 0 56px}
+.akce-prehled{display:grid;grid-template-columns:repeat(4,1fr);gap:0;background:var(--bila);border:1px solid var(--linka);border-radius:var(--r);overflow:hidden;box-shadow:0 20px 40px -30px rgba(80,20,20,.3)}
+.akce-prehled>div{padding:22px 24px;border-left:1px solid var(--linka);line-height:1.35}
+.akce-prehled>div:first-child{border-left:0}
+.akce-prehled small{display:block;font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--zlata-text);margin-bottom:6px}
+.akce-prehled b{display:block;font-weight:500;font-size:18px;color:var(--vin)}
+.akce-prehled span{display:block;font-size:14px;color:var(--text-tlum);margin-top:4px}
+.akce-prehled-pozn{text-align:center;font-size:15px;color:var(--text-tlum);margin:16px auto 0;max-width:none}
+.galerie-akce{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.galerie-akce img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:14px}
+.akce-pruvodce{display:grid;grid-template-columns:340px 1fr;gap:48px;align-items:center;max-width:1000px;margin:0 auto}
+.akce-pruvodce img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:var(--r)}
+@media (max-width:899px){
+  .akce-prehled{grid-template-columns:1fr 1fr}
+  .akce-prehled>div:nth-child(3){border-left:0}
+  .akce-prehled>div:nth-child(n+3){border-top:1px solid var(--linka)}
+  .galerie-akce{grid-template-columns:1fr 1fr}
+  .akce-pruvodce{grid-template-columns:1fr;gap:24px}
+  .akce-pruvodce img{max-width:320px}
+}
+.akce-pruvodce.obracene{grid-template-columns:1fr 380px}
+@media (max-width:899px){.akce-pruvodce.obracene{grid-template-columns:1fr}.akce-pruvodce.obracene img{order:-1}}
+
+/* Kalendář: barvy programů podle lístků květu */
+.t-ucitel{--k:#00A85D}.t-msmt{--k:#2F4FA2}.t-geris{--k:#ED2127}.t-kurz{--k:#F9ED32}.t-cesta{--k:#AB8E30}
+.terminy li[class^="t-"]{border-left:6px solid var(--k)}
+.terminy .kat{display:inline-flex;align-items:center;gap:7px;font-size:11px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--text-tlum);margin-bottom:6px}
+.terminy .kat::before,.legenda span::before{content:"";width:14px;height:14px;border-radius:50% 0 50% 50%;background:var(--k);transform:rotate(-45deg);flex:none;box-shadow:0 0 0 1px rgba(0,0,0,.08)}
+.legenda{display:flex;flex-wrap:wrap;gap:10px 22px;margin:0 0 34px;padding:16px 22px;background:var(--krem);border:1px solid var(--linka);border-radius:14px}
+.legenda span{display:inline-flex;align-items:center;gap:8px;font-size:15px}
+.akce-odkaz{display:flex;justify-content:space-between;align-items:center;gap:32px;flex-wrap:wrap;background:var(--krem);border:1px solid var(--linka);border-left:6px solid var(--zlata);border-radius:var(--r);padding:36px 40px}
+.akce-odkaz h2{margin:6px 0 8px}
+.akce-odkaz p{margin:0;max-width:620px}
+.doplnit{background:#fff3b0;color:#7f1619;font-weight:600;padding:1px 6px;border-radius:6px}
+.nei-gong-foto{display:grid;grid-template-columns:2fr 1fr;gap:14px;margin:22px 0 26px}
+.nei-gong-foto img{width:100%;height:340px;object-fit:cover;border-radius:14px}
+details .otazky{margin-top:8px}
+@media (max-width:899px){.nei-gong-foto{grid-template-columns:1fr}.nei-gong-foto img{height:auto}}
+/* Malé bubliny v kartách (Tao ženy, Bali jóga) */
+.mini-bubliny{display:grid;gap:16px;margin:18px 0 22px}
+.mb{position:relative;background:var(--krem);border:1px solid var(--linka);border-left:5px solid var(--k);border-radius:18px;padding:14px 16px 14px 60px}
+.mb::after{content:"";position:absolute;left:28px;bottom:-9px;width:16px;height:16px;background:var(--krem);border-right:1px solid var(--linka);border-bottom:1px solid var(--linka);transform:rotate(45deg)}
+.mb .n{position:absolute;left:14px;top:14px;width:32px;height:32px;display:grid;place-items:center;border-radius:50%;background:var(--k);color:#fff;font-weight:700;font-size:15px}
+.mb h4{margin:4px 0 4px;font-size:17px}
+.mb p{margin:0;font-size:15px;line-height:1.5}
