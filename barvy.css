@@ -1,0 +1,64 @@
+/* Barevná varianta: barvy kytičky (5 elementů), bez fialové. Jen ukázka. */
+:root{
+  --ohen:#E0262B; --ohen-tm:#B81E22; --ohen-nadech:#FDEDEC;
+  --drevo:#00A85D; --drevo-tm:#00804A; --drevo-nadech:#E6F6EE;
+  --zeme:#F9ED32; --zeme-tm:#8A7400; --zeme-nadech:#FFF9D6;
+  --voda:#2F4FA2; --voda-tm:#25407F; --voda-nadech:#EAEFF9;
+  --duha:linear-gradient(90deg,var(--ohen) 0 20%,var(--zeme) 20% 40%,var(--drevo) 40% 60%,var(--voda) 60% 80%,#e9e2d6 80% 100%);
+}
+/* duhový proužek nahoře a nad patičkou */
+.hlavicka{border-bottom:0}
+.hlavicka::after{content:"";display:block;height:5px;background:var(--duha)}
+.paticka{border-top:0;position:relative}
+.paticka::before{content:"";position:absolute;left:0;right:0;top:0;height:5px;background:var(--duha)}
+
+/* úvod: fakta v barvách elementů */
+.uvod{background:linear-gradient(180deg,#fff 0%,var(--zeme-nadech) 100%)}
+.fakt{border-top:4px solid var(--ohen)}
+.fakt:nth-child(2){border-top-color:var(--zeme)}
+.fakt:nth-child(3){border-top-color:var(--drevo)}
+.fakt:nth-child(4){border-top-color:var(--voda)}
+
+/* mise na jemně zeleném */
+.mise{background:var(--drevo-nadech)}
+.mise h2 .vin{color:var(--drevo-tm)}
+
+/* 3 cesty: každá svou barvou */
+#cesty{background:#fff}
+#cesty .karta-foto{border:0;border-top:8px solid var(--drevo);background:var(--drevo-nadech);box-shadow:0 20px 40px -30px rgba(0,80,40,.5)}
+#cesty .karta-foto:nth-child(2){border-top-color:var(--ohen);background:var(--ohen-nadech);box-shadow:0 20px 40px -30px rgba(120,20,20,.5)}
+#cesty .karta-foto:nth-child(3){border:0;border-top:8px solid var(--voda);background:var(--voda-nadech);box-shadow:0 20px 40px -30px rgba(20,40,110,.5)}
+#cesty .karta-foto small{color:var(--drevo-tm)}
+#cesty .karta-foto:nth-child(2) small{color:var(--ohen-tm)}
+#cesty .karta-foto:nth-child(3) small{color:var(--voda-tm)}
+#cesty .karta-foto .start{background:#fff;border-left-color:var(--drevo)}
+#cesty .karta-foto:nth-child(2) .start{border-left-color:var(--ohen)}
+#cesty .karta-foto:nth-child(3) .start{border-left-color:var(--voda)}
+#cesty .karta-foto .start small{color:var(--drevo-tm)}
+#cesty .karta-foto:nth-child(2) .start small{color:var(--ohen-tm)}
+#cesty .karta-foto:nth-child(3) .start small{color:var(--voda-tm)}
+#cesty .karta-foto .btn{background:var(--drevo-tm);color:#fff;box-shadow:none}
+#cesty .karta-foto:nth-child(2) .btn{background:var(--ohen-tm)}
+#cesty .karta-foto:nth-child(3) .btn{background:var(--voda)}
+
+/* cesta školy: kroky v barvách kytičky */
+.cesta::before{border-top-color:#d9d2c4}
+.cesta li::before{border-color:var(--ohen);color:var(--ohen-tm)}
+.cesta li:nth-child(2)::before{border-color:#E3C800;color:var(--zeme-tm)}
+.cesta li:nth-child(3)::before{border-color:var(--drevo);color:var(--drevo-tm)}
+.cesta li:nth-child(4)::before{border-color:var(--voda);color:var(--voda)}
+.cesta li.cil::before{background:var(--vin);border-color:var(--vin);color:#fff}
+
+/* novinka na žlutém */
+.pruh{background:var(--zeme-nadech);border-left:6px solid var(--zeme)}
+
+/* Kdo tě provede na jemně modrém */
+.sekce.krem:not(#cesty){background:var(--voda-nadech)}
+
+/* ohlasy: barevné uvozovky a horní linka */
+.ref{border-top:4px solid var(--ohen)}
+.ref p::before{color:var(--ohen)}
+.mrizka .ref:nth-child(2){border-top-color:var(--drevo)}
+.mrizka .ref:nth-child(2) p::before{color:var(--drevo)}
+.mrizka .ref:nth-child(3){border-top-color:var(--voda)}
+.mrizka .ref:nth-child(3) p::before{color:var(--voda)}

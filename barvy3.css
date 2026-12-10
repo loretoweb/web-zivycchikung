@@ -1,0 +1,110 @@
+/* Barevná varianta 3: barvy z návrhu (artefakt) - tmavě zelená, zlatá, světle žlutá, vínová, mátová. Ukázka. */
+:root{
+  --vin:#903030; --vin-tm:#6b2222; --vin-nadech:#f7e9e4;
+  --zel:#1F3A2E; --zel-tm:#14261E; --zel-svetla:#0DB26B; --mata:#E6F3EA;
+  --zlato:#F4BE2A; --zluta:#fff5d9;
+}
+h1,h2{color:var(--zel)}
+.uvod{background:#fff}
+.fakt{border-top:4px solid var(--zlato)}
+.btn{background:var(--zel)}
+.btn:hover{background:var(--zel-tm)}
+.menu .btn{background:var(--vin)}
+.menu .btn:hover{background:var(--vin-tm)}
+
+/* mise: plná zlatá */
+.mise{background:var(--zlato)}
+.mise h2{color:var(--zel)}
+.mise h2 .vin,.mise h2 span{color:var(--vin)}
+.mise p,.mise .perex,.mise .tlum{color:#2F2E2E}
+
+/* 3 cesty na světle žluté: zelená, zlatá, bílá s vínovým rámem */
+#cesty{background:var(--zluta)}
+#cesty .karta-foto{border:0;box-shadow:0 20px 40px -28px rgba(20,38,30,.55)}
+#cesty .karta-foto:nth-child(1){background:var(--zel)}
+#cesty .karta-foto:nth-child(1) h3,#cesty .karta-foto:nth-child(1) p{color:#fff}
+#cesty .karta-foto:nth-child(1) small{color:var(--zlato)}
+#cesty .karta-foto:nth-child(1) .start{background:rgba(255,255,255,.12);border-left-color:var(--zlato)}
+#cesty .karta-foto:nth-child(1) .start b,#cesty .karta-foto:nth-child(1) .start span{color:#fff}
+#cesty .karta-foto:nth-child(1) .btn.obrys{color:#fff;box-shadow:inset 0 0 0 1.5px #fff;background:transparent}
+#cesty .karta-foto:nth-child(2){background:var(--zlato)}
+#cesty .karta-foto:nth-child(2) h3,#cesty .karta-foto:nth-child(2) p,#cesty .karta-foto:nth-child(2) small{color:#2F2E2E}
+#cesty .karta-foto:nth-child(2) .start{background:rgba(255,255,255,.5);border-left-color:var(--zel)}
+#cesty .karta-foto:nth-child(2) .btn.obrys{color:#2F2E2E;box-shadow:inset 0 0 0 1.5px #2F2E2E;background:transparent}
+#cesty .karta-foto:nth-child(3){background:#fff;border:2px solid var(--vin);box-shadow:0 28px 50px -26px rgba(144,48,48,.5);transform:translateY(-8px)}
+#cesty .karta-foto:nth-child(3) small{color:var(--vin)}
+#cesty .karta-foto:nth-child(3) .start{background:var(--vin-nadech);border-left-color:var(--vin)}
+#cesty .karta-foto:nth-child(3) .start small{color:var(--vin)}
+#cesty .karta-foto:nth-child(3) .btn{background:var(--vin)}
+#cesty .karta-foto:nth-child(3) .btn:hover{background:var(--vin-tm)}
+
+/* cesta školy */
+.cesta::before{border-top-color:var(--zel-svetla)}
+.cesta li::before{border-color:var(--zel-svetla);color:var(--zel)}
+.cesta li.cil::before{background:var(--vin);border-color:var(--vin);color:#fff}
+
+/* novinka: plná vínová */
+.pruh{background:var(--vin)}
+.pruh h3,.pruh p,.pruh .rubrika{color:#fff}
+.pruh .btn{background:#fff;color:var(--vin)}
+.pruh .btn:hover{background:var(--vin-nadech)}
+
+/* tmavě zelené sekce (všechny .krem kromě 3 cest): bílý text, uvnitř bílých karet zase tmavý */
+.sekce.krem:not(#cesty){background:var(--zel);--text:#fff;--text-tlum:rgba(255,255,255,.88);--linka:rgba(255,255,255,.25);color:var(--text)}
+.sekce.krem:not(#cesty) h2,.sekce.krem:not(#cesty) h3{color:#fff}
+.sekce.krem:not(#cesty) h2 .vin,.sekce.krem:not(#cesty) .rubrika{color:var(--zlato)}
+.sekce.krem:not(#cesty) blockquote{color:#fff;border-left-color:var(--zlato)}
+.sekce.krem:not(#cesty) .odkaz{color:var(--zlato)}
+.sekce.krem:not(#cesty) .fajfky li::before{color:var(--zlato)}
+.sekce.krem:not(#cesty) .btn.obrys{color:#fff;box-shadow:inset 0 0 0 1.5px #fff;background:transparent}
+.sekce.krem:not(#cesty) :is(.karta,.ref,.ochutnavka,.formular,.otazka,.vysledek,.terminy li,.akce-karta,.cena-karta,.test .otazka){--text:#2F2E2E;--text-tlum:#5E554A;--linka:#EFE3CE;color:var(--text)}
+.sekce.krem:not(#cesty) :is(.karta,.ref,.ochutnavka,.formular,.akce-karta) :is(h2,h3){color:var(--text)}
+.sekce.krem:not(#cesty) :is(.karta,.ref,.ochutnavka,.formular,.akce-karta) .odkaz{color:var(--vin)}
+.sekce.krem:not(#cesty) :is(.karta,.ref,.formular) .rubrika{color:var(--vin)}
+.sekce.krem:not(#cesty) :is(.karta,.formular) .btn.obrys{color:var(--vin);box-shadow:inset 0 0 0 1.5px var(--vin)}
+.sekce.krem:not(#cesty) .karta .fajfky li::before{color:var(--zel-svetla)}
+
+/* ohlasy */
+.ref{border-color:var(--linka);box-shadow:0 18px 40px -30px rgba(40,50,30,.35)}
+.ref p::before{color:var(--zlato)}
+.ref cite{color:var(--zel)}
+
+/* závěrečná výzva: tmavě zelená */
+.zaver{background:var(--zel)}
+.zaver .rubrika{color:var(--zlato)}
+.zaver .btn{background:var(--zlato);color:#2F2E2E}
+.zaver .btn:hover{background:#e9ad10}
+
+/* patička tmavě zelená */
+.paticka{background:var(--zel-tm);border-top:0;color:#fff}
+.paticka img{mix-blend-mode:normal;background:#fff;border-radius:14px;padding:8px 12px}
+.paticka h4{color:var(--zlato)}
+.paticka a:hover{color:var(--zlato)}
+.paticka .male{color:rgba(255,255,255,.8)}
+.paticka .spodek{border-top-color:rgba(255,255,255,.2);color:rgba(255,255,255,.75)}
+.paticka .spodek a.web{color:var(--zlato)}
+
+/* žlutý pruh jako mise na úvodní stránce */
+.sekce.zluty{background:var(--zlato)}
+.sekce.zluty h2{color:var(--zel)}
+.sekce.zluty .rubrika{color:#2F2E2E}
+.zaver.vinovy{background:var(--vin)}
+.zaver.vinovy .btn{background:#fff;color:var(--vin)}
+.zaver.vinovy .btn:hover{background:var(--vin-nadech)}
+.zaver.zluty{background:var(--zlato);color:#2F2E2E}
+.zaver.zluty h2{color:var(--zel)}
+.zaver.zluty .btn{background:var(--vin);color:#fff}
+.zaver.zluty .btn:hover{background:var(--vin-tm)}
+.btn.vinove,.sekce .btn.vinove{background:var(--vin);color:#fff}
+.btn.vinove:hover,.sekce .btn.vinove:hover{background:var(--vin-tm)}
+.sekce.zluty .tlum,.sekce.zluty .videa-dve p{color:#2F2E2E}
+.sekce.zluty .cesta p,.sekce.zluty .perex{color:#2F2E2E}
+.sekce.zluty .cesta::before{border-top-color:var(--zel)}
+.sekce.krem:not(#cesty) .pilulka{color:#2F2E2E}
+.sekce.zluty .carky li,.sekce.zluty p{color:#2F2E2E}
+.sekce.zluty p[style*="color:var(--vin)"]{color:var(--vin)}
+.sekce.vinova{background:var(--vin);color:#fff}
+.sekce.vinova h2{color:#fff}
+.sekce.vinova .rubrika{color:var(--zlato)}
+.sekce.vinova .karta{--text:#2F2E2E;--text-tlum:#5E554A;color:var(--text)}
+.sekce.vinova > .obal > .male,.sekce.vinova > .obal > .male .odkaz{color:#fff}

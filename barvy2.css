@@ -1,0 +1,47 @@
+/* Barevná varianta 2: 3 barvy kytičky (zelená, žlutá, modrá), červená jen na tlačítka a zvýraznění. Ukázka. */
+:root{
+  --drevo:#00A85D; --drevo-tm:#00804A; --drevo-nadech:#E8F6EF;
+  --zeme:#F2D600; --zeme-tm:#7A6600; --zeme-nadech:#FFF8D4;
+  --voda:#2F4FA2; --voda-tm:#25407F; --voda-nadech:#EBF0FA;
+  --tri:linear-gradient(90deg,var(--drevo) 0 33.3%,var(--zeme) 33.3% 66.6%,var(--voda) 66.6% 100%);
+}
+.paticka{border-top:0;position:relative}
+.paticka::before{content:"";position:absolute;left:0;right:0;top:0;height:5px;background:var(--tri)}
+
+.uvod{background:#fff}
+.fakt{border-top:4px solid var(--drevo)}
+
+.mise{background:var(--drevo-nadech)}
+
+#cesty{background:#fff}
+#cesty .karta-foto{border:0;border-top:8px solid var(--drevo);background:var(--drevo-nadech);box-shadow:0 20px 40px -30px rgba(0,80,40,.5)}
+#cesty .karta-foto:nth-child(2){border-top-color:var(--zeme);background:var(--zeme-nadech);box-shadow:0 20px 40px -30px rgba(120,100,0,.5)}
+#cesty .karta-foto:nth-child(3){border:2px solid #E3A3A5;border-top:8px solid var(--voda);background:var(--voda-nadech);box-shadow:0 28px 50px -28px rgba(163,30,34,.45);transform:translateY(-8px)}
+#cesty .karta-foto small{color:var(--drevo-tm)}
+#cesty .karta-foto:nth-child(2) small{color:var(--zeme-tm)}
+#cesty .karta-foto:nth-child(3) small{color:var(--voda-tm)}
+#cesty .karta-foto .start{background:#fff;border-left-color:var(--drevo)}
+#cesty .karta-foto:nth-child(2) .start{border-left-color:var(--zeme)}
+#cesty .karta-foto:nth-child(3) .start{border-left-color:var(--voda)}
+#cesty .karta-foto .start small{color:var(--drevo-tm)}
+#cesty .karta-foto:nth-child(2) .start small{color:var(--zeme-tm)}
+#cesty .karta-foto:nth-child(3) .start small{color:var(--voda-tm)}
+/* tlačítka zůstávají červená (vínová) */
+#cesty .karta-foto .btn{background:var(--vin);color:#fff;box-shadow:none}
+#cesty .karta-foto .btn:hover{background:var(--vin-tm)}
+
+.cesta::before{border-top-color:#d9d2c4}
+.cesta li::before{border-color:var(--drevo);color:var(--drevo-tm)}
+.cesta li:nth-child(2)::before{border-color:var(--zeme);color:var(--zeme-tm)}
+.cesta li:nth-child(3)::before{border-color:var(--voda);color:var(--voda)}
+.cesta li:nth-child(4)::before{border-color:var(--drevo);color:var(--drevo-tm)}
+
+.pruh{background:var(--zeme-nadech);border-left:6px solid var(--zeme)}
+.sekce.krem:not(#cesty){background:var(--voda-nadech)}
+
+.ref{border-top:4px solid var(--drevo)}
+.ref p::before{color:var(--drevo)}
+.mrizka .ref:nth-child(2){border-top-color:var(--zeme)}
+.mrizka .ref:nth-child(2) p::before{color:#D9BE00}
+.mrizka .ref:nth-child(3){border-top-color:var(--voda)}
+.mrizka .ref:nth-child(3) p::before{color:var(--voda)}

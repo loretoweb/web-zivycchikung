@@ -4,16 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Vitality Qigong · čchi-kung online pro začátečníky i pokročilé · Živý čchi-kung</title>
-<meta name="description" content="Pravidelné online lekce čchi-kungu pro začátečníky i pokročilé. Každý čtvrtek 45 minut, platba vždy na 2 měsíce podle ročního období.">
+<meta name="description" content="Pravidelné online lekce čchi-kungu pro začátečníky i pokročilé. Každý čtvrtek 45 minut, platba na 2 měsíce podle ročního období nebo na celý rok.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styl.css">
+<link rel="stylesheet" href="barvy3.css">
 </head>
 <body>
 <header class="hlavicka">
   <div class="obal">
-    <a class="logo" href="index.html"><img src="obrazky/zivy-cchikung-logo.png" alt="Živý čchi-kung" width="1536" height="814"></a>
-    <ul class="menu" id="menu"><li><a href="index.html">O škole</a></li><li><a href="profesni-studium.html">Profesní studium</a></li><li><a href="zive-kurzy.html">Živé kurzy</a></li><li><a href="online.html" class="ted">Online</a></li><li><a href="blog.html">Blog</a></li><li><a href="kontakt.html">Kontakty</a></li><li><a class="btn" href="tajemstvi-vnitrniho-klidu.html">Začni zdarma</a></li></ul>
+    <a class="logo" href="index.html"><img src="obrazky/zivy-cchikung-logo-dovetek.png" alt="Živý čchi-kung s Míšou Sklářovou a týmem" width="900" height="458"></a>
+    <ul class="menu" id="menu"><li><a href="index.html">O škole</a></li><li><a href="profesni-studium.html">Profesní studium</a></li><li><a href="zive-kurzy.html">Živé kurzy</a></li><li><a href="online.html" class="ted">Online</a></li><li><a href="kalendar-akci.html">Kalendář</a></li><li><a href="blog.html">Blog</a></li><li><a href="kontakt.html">Kontakty</a></li><li><a class="btn" href="tajemstvi-vnitrniho-klidu.html">Začni zdarma</a></li></ul>
     <button class="hamburger" onclick="document.getElementById('menu').classList.toggle('otevrene')">Menu ☰</button>
   </div>
 </header>
@@ -30,13 +31,16 @@
         <div class="fakt"><small>Kde</small><b>online i ze záznamu</b></div>
         <div class="fakt"><small>Cena</small><b>1 990 Kč / 2 měsíce</b></div>
       </div>
-      <a class="btn" href="#cena">Chci se přidat ↓</a>
+      <div class="tlacitka">
+        <a class="btn vinove" href="#obdobi">Vybrat si období</a>
+        <a class="odkaz" href="#plan">Plán lekcí ↓</a>
+      </div>
     </div>
-    <div class="uvod-foto"><img src="obrazky/uvod-zlata-krajina.jpg" alt="Míša Liyah Sklářová cvičí čchi-kung ve zlatavé krajině" width="1600" height="830" style="object-position:30% center"></div>
+    <div class="uvod-foto"><img src="obrazky/misa-vitality-park.jpg" alt="Míša Liyah Sklářová cvičí čchi-kung v podzimním parku" width="1500" height="1000" style="object-position:35% center"></div>
   </div>
 </section>
 
-<section class="sekce krem">
+<section class="sekce zluty">
   <div class="obal sloupec">
     <div class="rubrika">Znáš to?</div>
     <h2>„Až pak. Až za chvíli.“</h2>
@@ -44,38 +48,128 @@
       <li>Pracuješ, spěcháš a vydáváš energii pořád stejně.</li>
       <li>Víš, co by ti prospělo: víc se hýbat, líp spát, odpočívat.</li>
       <li>Jenže ta chvíle pro sebe často nepřijde. Ne proto, že nechceš.</li>
+      <li>Pozornost dáváš jinam než sobě. Dokud si o ni tělo neřekne samo: únavou, bolestí zad nebo hlavy.</li>
     </ul>
     <p style="font-size:clamp(24px,2.8vw,32px);font-weight:300;line-height:1.35;color:var(--vin);margin-top:32px">Nechybí nám další informace. Chybí nám pravidelnost.</p>
-    <p class="perex">Proto se ve Vitality potkáváme každý týden. Na chvíli necháš práci stranou, rozhýbeš tělo a v klidu se nadechneš.</p>
+    <p class="perex">Proto jsem vytvořila Vitality Qigong. Ne další sestavu cviků, ale cestu, během které si péči o sebe uděláš zvykem. Na chvíli necháš práci stranou, rozhýbeš tělo a v klidu se nadechneš.</p>
   </div>
 </section>
 
 <section class="sekce">
   <div class="obal">
-    <div class="hlava-sekce sloupec">
+    <div class="hlava-sekce sloupec" style="max-width:none">
       <div class="rubrika">Jak to probíhá</div>
       <h2>Rok má svůj rytmus. <span class="vin">A tvoje tělo také.</span></h2>
     </div>
     <div class="mrizka m3">
-      <div class="karta"><div class="velke">1×<span>týdně</span></div><small>Čtvrtek 20:30</small><p style="margin-top:8px">45 minut živé online praxe. Když to nestihneš, zacvičíš si ze záznamu.</p></div>
-      <div class="karta"><div class="velke">8<span>lekcí</span></div><small>V každém období</small><p style="margin-top:8px">Platíš vždy na 2 měsíce. Téma cvičení se mění s ročním obdobím.</p></div>
-      <div class="karta"><div class="velke">6<span>období</span></div><small>Cesta podle přírody</small><p style="margin-top:8px">Od zimy přes jaro, léto a podzim zpátky k sobě. Pokračuješ, jak dlouho chceš.</p></div>
+      <div class="karta"><div class="velke">1×<span>týdně</span></div><small>Čtvrtek 20:30</small><p style="margin-top:8px">45 minut živé online praxe. Krátké cviky, které zvládneš i u pracovního stolu. Když to nestihneš, zacvičíš si ze záznamu.</p></div>
+      <div class="karta"><div class="velke">8<span>lekcí</span></div><small>V každém období</small><p style="margin-top:8px">Platíš vždy na 2 měsíce. Každý měsíc má svůj orgán a téma podle tradiční čínské medicíny.</p></div>
+      <div class="karta"><div class="velke">6<span>období</span></div><small>Cesta podle přírody</small><p style="margin-top:8px">Od zimy přes jaro, léto a podzim pokračuješ, jak dlouho chceš. Přidat se můžeš kdykoli.</p></div>
     </div>
-    <div class="pilulky" style="margin-top:36px">
-      <span class="pilulka">zimní: leden a únor</span><span class="pilulka">jarní: březen a duben</span><span class="pilulka">letní: květen a červen</span><span class="pilulka">prázdninové: červenec a srpen</span><span class="pilulka">pozdně letní: září a říjen</span><span class="pilulka">podzimní: listopad a prosinec</span>
+  </div>
+</section>
+
+<section class="sekce krem" id="plan">
+  <div class="obal">
+    <div class="hlava-sekce sloupec stred" style="max-width:none">
+      <div class="rubrika">Plán lekcí 2026–27</div>
+      <h2>Každý měsíc 1 orgán, každý týden 1 téma</h2>
+      <p class="perex" style="max-width:none">Vyber si období, které tě láká, nebo jdi celou cestu. Platíš vždy za 2 měsíce, 8 lekcí.</p>
+    </div>
+    <div class="mrizka m3" id="obdobi" style="align-items:stretch">
+      <div class="karta" style="display:flex;flex-direction:column">
+        <small>Podzimní cesta · 11+12/2026 · právě běží</small>
+        <h3>Plíce a tlusté střevo</h3>
+        <p style="margin-top:10px"><b>Listopad: plíce</b><br>Uvolnění šíje a ramen · Prostor pro nádech · Z napětí do klidu · Lehkost mezi lopatkami</p>
+        <p style="margin-top:10px"><b>Prosinec: tlusté střevo</b><br>Povolení sevřeného břicha · Volný pas a pohyblivé boky · Setřesení vánoční napětí · Lehkost po svátečním sezení</p>
+        <p class="male" style="margin-top:10px">Odehrané lekce máš ze záznamu.</p>
+        <div style="margin-top:auto;padding-top:18px"><a class="btn obrys" href="https://form.fapi.cz/?id=acd8e3ae-a59a-42c0-ba48-018c27d109da">Chci 11+12/2026</a></div>
+      </div>
+      <div class="karta zvyraznena" style="display:flex;flex-direction:column">
+        <small>Zimní cesta · 1+2/2027</small>
+        <h3>Močový měchýř a ledviny</h3>
+        <p style="margin-top:10px"><b>Leden: močový měchýř</b><br>Probuzení ztuhlých zad · Volná lýtka a zadní strana stehen · Uvolnění beder po sezení · Pružnost od pat k hlavě</p>
+        <p style="margin-top:10px"><b>Únor: ledviny</b><br>Zahřátí studených chodidel · Pevné nohy, měkká kolena · Úleva unaveným bedrům · Pohyb, který nevyčerpává</p>
+        <div style="margin-top:auto;padding-top:18px"><a class="btn vinove" href="https://form.fapi.cz/?id=acd8e3ae-a59a-42c0-ba48-018c27d109da">Chci 1+2/2027</a></div>
+      </div>
+      <div class="karta" style="display:flex;flex-direction:column">
+        <small>Jarní cesta · 3+4/2027</small>
+        <h3>Žlučník a játra</h3>
+        <p style="margin-top:10px"><b>Březen: žlučník</b><br>Prostor v bocích · Rozhýbání ztuhlých kyčlí · Rovnováha bez křeče · Otočka s lehkostí</p>
+        <p style="margin-top:10px"><b>Duben: játra</b><br>Pružnost jako bambus · Uvolnění žeber a pasu · Pomoc pro usazený vztek · Odpočinek pro unavené oči</p>
+        <div style="margin-top:auto;padding-top:18px"><a class="btn vinove" href="https://form.fapi.cz/?id=acd8e3ae-a59a-42c0-ba48-018c27d109da">Chci 3+4/2027</a></div>
+      </div>
+      <div class="karta" style="display:flex;flex-direction:column">
+        <small>Letní cesta · 5+6/2027</small>
+        <h3>Srdce a tenké střevo</h3>
+        <p style="margin-top:10px"><b>Květen: srdce</b><br>Otevři hrudník, povol ramena · Klid v těle i během shonu · Lehké paže, volné ruce · Radost v každém kroku</p>
+        <p style="margin-top:10px"><b>Červen: tenké střevo</b><br>Uvolni břicho a pánev · Lopatky v pohybu · Volnost od malíčku k rameni · Protáhni tělo do délky</p>
+        <div style="margin-top:auto;padding-top:18px"><a class="btn vinove" href="https://form.fapi.cz/?id=acd8e3ae-a59a-42c0-ba48-018c27d109da">Chci 5+6/2027</a></div>
+      </div>
+      <div class="karta" style="display:flex;flex-direction:column">
+        <small>Prázdninová cesta · 7+8/2027</small>
+        <h3>Trojitý ohřívač a osrdečník</h3>
+        <p style="margin-top:10px"><b>Červenec: trojitý ohřívač</b><br>Probuď tělo od hlavy k patám · Propoj ruce, trup a nohy · Uvolni boky i podpaží · Zpomal v letním horku</p>
+        <p style="margin-top:10px"><b>Srpen: osrdečník a krevní oběh</b><br>Rozhýbej těžké nohy · Probuď dlaně a prsty · Prostor před srdcem · Rozproudit pohyb v celém těle</p>
+        <div style="margin-top:auto;padding-top:18px"><a class="btn vinove" href="https://form.fapi.cz/?id=acd8e3ae-a59a-42c0-ba48-018c27d109da">Chci 7+8/2027</a></div>
+      </div>
+      <div class="karta" style="display:flex;flex-direction:column">
+        <small>Cesta pozdního léta · 9+10/2027</small>
+        <h3>Slezina a žaludek</h3>
+        <p style="margin-top:10px"><b>Září: slezina a slinivka</b><br>Najdi svůj střed · Unavené nohy po celém dni · Klidnější hlava, volnější břicho · Pět minut pro každodenní sílu</p>
+        <p style="margin-top:10px"><b>Říjen: žaludek</b><br>Restart na židli · Dech pro klidné břicho · Pevný střed, zdravé hranice · Uzemnění po náročném dni · Setřást napětí, najít lehkost</p>
+        <div style="margin-top:auto;padding-top:18px"><a class="btn vinove" href="https://form.fapi.cz/?id=acd8e3ae-a59a-42c0-ba48-018c27d109da">Chci 9+10/2027</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sekce">
+  <div class="obal dvojice" style="align-items:center">
+    <div class="foto" style="aspect-ratio:auto;background:none;box-shadow:none"><img src="obrazky/vitality-mapa-organovych-hodin.jpg" alt="Mapa orgánových hodin: 12 orgánů během roku" loading="lazy" style="height:auto;border-radius:14px;box-shadow:0 14px 36px rgba(0,0,0,.18)"></div>
+    <div class="sloupec">
+      <div class="rubrika">Tvůj kompas k vlastní vitalitě</div>
+      <h2>12 měsíců, 12 orgánů, <span class="vin">jedna mapa péče</span></h2>
+      <p class="perex">Během roku se postupně učíš rozumět svému tělu. Poznat, kdy potřebuje pohyb a kdy klid. Kdy energii vydáváš a kdy ji potřebuješ doplnit.</p>
+      <p>Nejde o rychlou změnu. Jde o to, abys svému tělu porozuměla a měla vlastní mapu péče, kterou můžeš používat i dlouho po skončení roku.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sekce zluty">
+  <div class="obal">
+    <div class="hlava-sekce sloupec stred">
+      <div class="rubrika">Tvoje výbava</div>
+      <h2>Co si z lekcí odneseš</h2>
+      <p class="perex">Cvičit můžeš doma, na dovolené, v parku nebo na zahradě. Živě nebo ze záznamu.</p>
+    </div>
+    <div class="pilulky stred" style="margin:0 auto">
+      <span class="pilulka">krátké praxe na stres a chaos</span><span class="pilulka">dech pro zklidnění</span><span class="pilulka">cviky pro páteř, šlachy a kosti</span><span class="pilulka">praxe pro jednotlivé orgány</span><span class="pilulka">ranní sestava pro energii</span><span class="pilulka">večerní praxe pro spánek</span><span class="pilulka">meditace v pohybu</span><span class="pilulka">čchi-kung v přírodě</span><span class="pilulka">porozumění emocím a tělu</span><span class="pilulka">principy Tao do všedního dne</span>
+    </div>
+  </div>
+</section>
+
+<section class="sekce">
+  <div class="obal">
+    <div class="hlava-sekce sloupec stred" style="max-width:none">
+      <div class="rubrika">Co se změní</div>
+      <h2>Nečekáš, až tělo řekne stop. <span class="vin">Pečuješ o sebe průběžně.</span></h2>
+    </div>
+    <div class="mrizka m2" style="max-width:960px;margin:0 auto">
+      <div class="karta"><h3>Máš svůj rytmus</h3><p>Péče o sebe přestane být něco, na co „není čas“.</p></div>
+      <div class="karta"><h3>Rozumíš svému tělu</h3><p>Poznáš, kdy potřebuje pohyb, odpočinek nebo doplnit energii.</p></div>
+      <div class="karta"><h3>Máš vlastní výbavu</h3><p>Krátké praxe na páteř, stres, spánek i zklidnění mysli.</p></div>
+      <div class="karta"><h3>Umíš se vracet k sobě</h3><p>Jednoduché nástroje, které ti zůstanou na celý život.</p></div>
     </div>
   </div>
 </section>
 
 <section class="sekce krem">
-  <div class="obal">
-    <div class="hlava-sekce sloupec stred">
-      <div class="rubrika">Tvoje výbava</div>
-      <h2>Co si z lekcí odneseš</h2>
-    </div>
-    <div class="pilulky stred" style="margin:0 auto">
-      <span class="pilulka">krátké praxe na stres a chaos</span><span class="pilulka">dech pro zklidnění</span><span class="pilulka">cviky pro páteř, šlachy a kosti</span><span class="pilulka">ranní sestava pro energii</span><span class="pilulka">večerní praxe pro spánek</span><span class="pilulka">meditace v pohybu</span><span class="pilulka">čchi-kung v přírodě</span><span class="pilulka">porozumění emocím a tělu</span><span class="pilulka">principy Tao do všedního dne</span>
-    </div>
+  <div class="obal sloupec stred" style="max-width:900px">
+    <div class="rubrika">Ukázka</div>
+    <h2>Podívej se, jak to vypadá</h2>
+    <p class="tlum stred"><b>Malá ukázka z první lekce s Míšou</b></p>
+    <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/FCqW7U6_0RM" title="Vitality Qigong, ukázka z první lekce" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
   </div>
 </section>
 
@@ -86,29 +180,57 @@
       <div class="rubrika">Provede tě Míša Liyah</div>
       <h2>V 21 letech jsem byla na dně svých sil</h2>
       <p class="perex">Seděla jsem víc než 10 hodin denně za šicím strojem v cizině. Onemocněla jsem, mizela radost i energie. Pak jsem našla knihu o čchi-kungu a poprvé uviděla, kde mi energie uniká.</p>
-      <blockquote>Změnu nevytváří to, co uděláme jednou. Ale to, k čemu se dokážeme pravidelně vracet.</blockquote>
+      <blockquote>Změnu nevytváří to, co uděláme jednou.<br>Ale to, k čemu se dokážeme pravidelně vracet.</blockquote>
+      <p>Čchi-kungu se věnuji 30 let a provázela jsem tisíce žen a mužů. Proto je Vitality cesta, ne jednorázový kurz. Nechci tě naučit jen cvičit. Chci tě naučit rozumět vlastnímu tělu, energii a principům, které můžeš používat celý život.</p>
+      <p><a class="odkaz" href="o-mne.html">Více o Míše →</a></p>
     </div>
   </div>
 </section>
 
-<section class="sekce krem" id="cena">
+<section class="sekce zluty">
+  <div class="obal dvojice" style="align-items:center">
+    <div class="sloupec">
+      <div class="rubrika">Vaše ohlasy</div>
+      <h2>Co říkají ty, které už cvičí</h2>
+      <div class="ref bublina" style="margin-top:20px"><p>Jen se raduju, že to cvičení je tak úžasný, že mě samo uvolňuje. Můj život díky tomu dostal úplně nový směr a smysl.</p><cite>Monika</cite></div>
+    </div>
+    <div class="foto"><img src="obrazky/vitality-cviceni-u-jezera.jpg" alt="Skupina cvičí čchi-kung na louce u jezera" loading="lazy"></div>
+  </div>
+</section>
+
+<section class="sekce vinova" id="cena">
   <div class="obal">
-    <div class="hlava-sekce sloupec stred">
+    <div class="hlava-sekce sloupec stred" style="max-width:none">
       <div class="rubrika">Cena</div>
-      <h2>Jedno období, 8 lekcí</h2>
+      <h2>Vyber si, jak chceš cvičit</h2>
+      <p class="perex" style="max-width:none;color:#fff">Všechno běží online, živě i ze záznamu. Přidat se můžeš kdykoli během roku, předchozí lekce máš ze záznamu.</p>
     </div>
-    <div class="karta zvyraznena" style="max-width:500px;margin:0 auto">
-      <small>Pravidelná týdenní praxe</small>
-      <h3>Vitality Qigong</h3>
-      <div class="cena">1 990 Kč<span>/ 2 měsíce</span></div>
-      <ul class="fajfky">
-        <li>8 živých online lekcí, čtvrtek 20:30</li>
-        <li>záznamy v členské sekci</li>
-        <li>témata podle ročního období</li>
-      </ul>
-      <a class="btn" href="https://form.fapi.cz/?id=acd8e3ae-a59a-42c0-ba48-018c27d109da">Chci se přidat</a>
+    <div class="mrizka m2" style="max-width:900px;margin:0 auto;align-items:start">
+      <div class="karta">
+        <small>Na 2 měsíce · 1 období</small>
+        <h3>Vitality Qigong</h3>
+        <div class="cena">1 990 Kč<span>/ 2 měsíce</span></div>
+        <ul class="fajfky">
+          <li>8 živých lekcí, čtvrtek 20:30</li>
+          <li>záznamy v členské sekci</li>
+          <li>období podle elementů: 1+2, 3+4, 5+6, 7+8, 9+10, 11+12</li>
+        </ul>
+        <div style="margin-top:22px"><a class="btn obrys" href="#obdobi">Vybrat si období</a></div>
+      </div>
+      <div class="karta zvyraznena">
+        <small>Nejvýhodnější · celý rok</small>
+        <h3>Vitality Qigong na rok</h3>
+        <div class="cena">9 970 Kč<span>/ rok</span></div>
+        <ul class="fajfky">
+          <li>48 živých lekcí, čtvrtek 20:30</li>
+          <li>záznamy v členské sekci na rok</li>
+          <li>certifikát za účast po celý rok</li>
+          <li>dárek: 4 lekce živého čchi-kungu ze záznamu v hodnotě 990 Kč</li>
+        </ul>
+        <div style="margin-top:22px"><a class="btn vinove" href="https://form.fapi.cz/?id=faa1fa45-aaa6-4e6b-8af4-003f0e1df739">Chci celý rok</a></div>
+      </div>
     </div>
-    <p class="male stred" style="margin-top:28px">Chceš cvičit jen ze záznamu, kdykoli? <a class="odkaz" href="knihovna.html">Online knihovna za 299 Kč měsíčně →</a></p>
+    <p class="male stred" style="margin-top:28px">Platba bezpečně přes FAPI. Dotaz? Zavolej 777 204 028 nebo napiš na <a class="odkaz" href="mailto:info@zivycchikung.cz">info@zivycchikung.cz</a></p>
   </div>
 </section>
 
@@ -121,7 +243,10 @@
     <div class="dotazy stred">
       <details open><summary>Pro koho je Vitality?</summary><p>Pro začátečníky i pokročilé, kteří chtějí pravidelně cvičit z pohodlí domova, navýšit svou energii a cítit radost. Cviky jsou krátké, některé zvládneš i na židli.</p></details>
       <details><summary>Co když nestihnu čtvrteční lekci?</summary><p>Každá lekce je ze záznamu v členské sekci. Cvičit můžeš, kdy se ti to hodí.</p></details>
+      <details><summary>Můžu se přidat i teď, uprostřed roku?</summary><p>Ano, kdykoli. Předchozí lekce dostaneš ze záznamu.</p></details>
+      <details><summary>Jak dlouho budu mít přístup k záznamům?</summary><p>Záznamy máš v členské sekci k dispozici na rok.</p></details>
       <details><summary>Musím mít Telegram?</summary><p>Ne. Program probíhá online v členské sekci.</p></details>
+      <details><summary>Dostanu certifikát?</summary><p>Ano, za účast po celý rok. Stačí poslat vyplněný kalendář účasti všech 48 online lekcí.</p></details>
       <details><summary>Můžu program přerušit?</summary><p>Ano, kdykoli se můžeš vrátit v dalším období. Peníze se nevracejí ani nepřevádějí na jiný kurz. Podrobnosti v <a class="odkaz" href="obchodni-podminky.html">obchodních podmínkách</a>.</p></details>
     </div>
   </div>
@@ -131,17 +256,18 @@
 <footer class="paticka">
   <div class="obal">
     <div>
-      <img src="obrazky/zivy-cchikung-logo.png" alt="Živý čchi-kung" width="1536" height="814">
+      <img src="obrazky/zivy-cchikung-logo-dovetek.png" alt="Živý čchi-kung s Míšou Sklářovou a týmem" width="900" height="458">
       <p class="male">Živost v těle. Živost v životě.<br>Škola čchi-kungu s akreditací MŠMT.</p>
     </div>
     <div>
       <h4>Studium</h4>
       <ul>
         <li><a href="profesni-studium.html">Profesní studium MŠMT</a></li>
+        <li><a href="akreditace-msmt.html">Akreditace MŠMT</a></li>
+        <li><a href="ucebni-plan.html">Učební plán</a></li>
         <li><a href="cesta-ucitele.html">Cesta učitele</a></li>
-        <li><a href="zive-kurzy.html#kurz-18-forem">Kurz Tai Chi Qigong 18 forem</a></li>
-        <li><a href="https://www.zivycchikung.com/seznam-absolventu">Lektoři v regionech</a></li>
-        <li><a href="https://www.zivycchikung.com/kalendar-akci">Kalendář akcí</a></li>
+        <li><a href="lektori-v-regionech.html">Lektoři v regionech</a></li>
+        <li><a href="proc-zivy-cchikung.html">Živý čchi-kung</a></li>
       </ul>
     </div>
     <div>
@@ -150,18 +276,20 @@
         <li><a href="zive-kurzy.html">Živé kurzy</a></li>
         <li><a href="online.html">Online</a></li>
         <li><a href="zive-kurzy.html#bali">Transformační cesta Bali</a></li>
-        <li><a href="proc-zivy-cchikung.html">Proč Živý čchi-kung</a></li>
-        <li><a href="tajemstvi-vnitrniho-klidu.html">Začni zdarma</a></li>
+        <li><a href="programy-na-objednavku.html">Speciálně na míru</a></li>
+        <li><a href="zdarma.html">Začni zdarma</a></li>
+        <li><a href="kalendar-akci.html">Kalendář akcí</a></li>
       </ul>
     </div>
     <div>
       <h4>Kontakt</h4>
       <ul>
         <li><a href="konzultace.html">Konzultace s Michaelou</a></li>
+        <li><a href="centrum-loreto.html">Centrum Loreto</a></li>
         <li><a href="kontakt.html">Kontakty</a></li>
         <li><a href="reference.html">Reference</a></li>
         <li><a href="obchodni-podminky.html">Obchodní podmínky</a></li>
-        <li><a href="https://www.zivycchikung.com/ochrana-udaju">Ochrana osobních údajů</a></li>
+        <li><a href="ochrana-udaju.html">Ochrana osobních údajů</a></li>
       </ul>
     </div>
     <div class="spodek">
